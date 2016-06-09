@@ -11,9 +11,9 @@ password: 8JFmRFsPPAy6
 
 ## Git-ftp
 ### Setup
-git config git-ftp.url ftp.cluster003.ovh.net
-git config git-ftp.user themannetd
-git config git-ftp.password Titaestcool87
+git config git-ftp.url ftp.cluster003.ovh.net  
+git config git-ftp.user themannetd  
+git config git-ftp.password Titaestcool87  
 
 ### Upload all files
 git ftp init
